@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://suparnex-lab.github.io/sitemap.xml
